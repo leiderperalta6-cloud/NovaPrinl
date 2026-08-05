@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NovaPrint Colombia</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="barra-superior">
+🚚 Envío GRATIS a toda Colombia | 💳 Pago contra entrega | ⭐ Atención por WhatsApp
+</div>
+
+<header class="hero">
+
+<div class="logo-premium">🖨️ NOVAPRINT</div>
+
+<h1>Mini Impresora Portátil</h1>
+
+<div class="premium">
+🏆 Producto #1 en Colombia
+</div>
+
+<p class="subtitulo">
+La mini impresora portátil que todos quieren.
+Imprime fotos, notas, etiquetas y mucho más desde tu celular.
+</p>
+
+<div class="oferta">
+🔥 OFERTA DEL DÍA
+</div>
+
+<div class="descuento">
+-50% DE DESCUENTO
+</div>
+
+<div id="contador">
+⏰ Oferta termina en:
+<span id="tiempo"></span>
+</div>
+
+<a href="https://wa.me/57 321 828 0502?text=Hola,%20quiero%20comprar%20la%20Mini%20Impresora."
+class="comprar-ahora">
+
+🛒 Comprar Ahora
+
+</a>
+
+</header>
+
+<section class="producto">
+
+<h2>La Mini Impresora Inteligente que transforma tus ideas</h2>
+
+<div class="carrusel">
+    <img id="imagenCarrusel" src="1.jpg" alt="Mini Impresora">
+</div>
+
+</section>
+
+<section class="beneficios">
+
+<h2>¿Por qué elegir nuestra Mini Impresora?</h2>
+
+<div class="caja">📱 Conéctala por Bluetooth en segundos.</div>
+
+<div class="caja">🖨️ Imprime fotos, apuntes, etiquetas y listas.</div>
+
+<div class="caja">🔋 Batería recargable de larga duración.</div>
+
+<div class="caja">🎁 Incluye un rollo de papel para comenzar.</div>
+
+<div class="caja">🚚 Envío GRATIS a toda Colombia.</div>
+
+</section>
+
+<section class="resenas">
+
+<h2>⭐⭐⭐⭐⭐ Lo que opinan nuestros clientes</h2>
+
+<div class="resena">
+<p>"Muy fácil de usar. La conexión fue rápida y llegó en buen estado."</p>
+<span>⭐⭐⭐⭐⭐</span>
+</div>
+
+<div class="resena">
+<p>"Excelente para imprimir notas y etiquetas. Muy recomendada."</p>
+<span>⭐⭐⭐⭐⭐</span>
+</div>
+
+<div class="resena">
+<p>"Muy buena relación calidad-precio. Me encantó."</p>
+<span>⭐⭐⭐⭐⭐</span>
+</div>
+
+</section>
+
+<section class="incluye">
+
+<h2>📦 ¿Qué incluye la caja?</h2>
+
+<div class="item">🖨️ 1 Mini impresora térmica.</div>
+
+<div class="item">🧻 1 Rollo de papel térmico.</div>
+
+<div class="item">🔌 1 Cable USB.</div>
+
+<div class="item">📖 Manual de usuario.</div>
+
+</section>
+
+<section class="faq">
+
+<h2>❓ Preguntas frecuentes</h2>
+
+<details>
+<summary>¿Necesita tinta?</summary>
+<p>No. Utiliza tecnología térmica, por lo que no necesita tinta.</p>
+</details>
+
+<details>
+<summary>¿Se conecta al celular?</summary>
+<p>Sí. Funciona mediante Bluetooth con Android y iPhone.</p>
+</details>
+
+<details>
+<summary>¿Qué puedo imprimir?</summary>
+<p>Fotos, notas, etiquetas, listas, códigos QR y mucho más.</p>
+</details>
+
+<details>
+<summary>¿Tiene garantía?</summary>
+<p>Sí, por defectos de fábrica.</p>
+</details>
+
+</section>
+
+<section class="garantia">
+
+<h2>🛡️ Compra con confianza</h2>
+
+<p>✅ Pago contra entrega.</p>
+
+<p>✅ Garantía por defectos de fábrica.</p>
+
+<p>✅ Atención personalizada por WhatsApp.</p>
+
+<p>✅ Envíos a toda Colombia.</p>
+
+</section>
+
+<p class="contra">
+🚚 Pago contra entrega disponible en gran parte de Colombia.
+</p>
+
+<a href="https://wa.me/57 321 828 0502?text=Hola,%20quiero%20comprar%20la%20Mini%20Impresora."
+class="boton">
+<section class="estadisticas">
+
+<div class="dato">
+<h2>2500+</h2>
+<p>Clientes satisfechos</p>
+</div>
+
+<div class="dato">
+<h2>4.9⭐</h2>
+<p>Calificación promedio</p>
+</div>
+
+<div class="dato">
+<h2>24H</h2>
+<p>Despacho rápido</p>
+</div>
+
+<div class="dato">
+<h2>100%</h2>
+<p>Pago seguro</p>
+</div>
+
+</section>
+Comprar por WhatsApp
+
+</a>
+
+<a href="https://wa.me/57 321 828 0502"
+class="whatsapp-fijo"
+target="_blank">
+
+💬
+
+</a>
+
+<script src="script.js"></script>
+
+<script>
+
+let tiempo=3600;
+
+setInterval(function(){
+
+let horas=Math.floor(tiempo/3600);
+let minutos=Math.floor((tiempo%3600)/60);
+let segundos=tiempo%60;
+
+document.getElementById("tiempo").innerHTML=
+horas.toString().padStart(2,"0")+":"+
+minutos.toString().padStart(2,"0")+":"+
+segundos.toString().padStart(2,"0");
+
+if(tiempo>0){
+tiempo--;
+}else{
+tiempo=3600;
+}
+
+},1000);
+
+</script>
+<footer class="footer">
+
+<h2>NovaPrint Colombia</h2>
+
+<p>La mejor tienda de mini impresoras térmicas en Colombia.</p>
+
+<p>📍 Envíos a todo Colombia</p>
+
+<p>📲 WhatsApp: +57 321 828 0502</p>
+
+<p>© 2026 NovaPrint Colombia - Todos los derechos reservados.</p>
+
+</footer>
+</body>
+<div class="barra-superior">
+🔥 OFERTA HOY | 🚚 Envío GRATIS a toda Colombia | 💳 Pago Contra Entrega | ⭐ Más de 2.500 clientes satisfechos
+</div>
+</html>

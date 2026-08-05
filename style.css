@@ -1,0 +1,431 @@
+/* ===== ESTILOS GENERALES ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fb;
+    color:#222;
+    line-height:1.6;
+}
+
+/* ===== BARRA SUPERIOR ===== */
+
+.barra-superior{
+    background:#25D366;
+    color:#fff;
+    text-align:center;
+    padding:12px;
+    font-size:15px;
+    font-weight:bold;
+}
+
+/* ===== ENCABEZADO ===== */
+
+.hero{
+    background:linear-gradient(135deg,#111827,#25D366);
+    color:white;
+    text-align:center;
+    padding:45px 20px;
+    border-bottom-left-radius:30px;
+    border-bottom-right-radius:30px;
+}
+
+.hero h1{
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+.subtitulo{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.oferta{
+    display:inline-block;
+    background:#FFD700;
+    color:#111;
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+#contador{
+    background:#ff3b30;
+    color:white;
+    padding:12px;
+    border-radius:15px;
+    width:max-content;
+    margin:20px auto;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.comprar-ahora{
+    display:inline-block;
+    margin-top:20px;
+    background:white;
+    color:#25D366;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* ===== PRODUCTO ===== */
+
+.producto{
+    text-align:center;
+    padding:25px;
+}
+
+.producto h2{
+    margin-bottom:20px;
+}
+
+.carrusel{
+    text-align:center;
+}
+
+.carrusel{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    margin:20px 0;
+}
+
+.carrusel img{
+    width:220px !important;
+    max-width:220px !important;
+    height:auto !important;
+    display:block;
+    margin:auto;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.beneficios h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.caja{
+    background:#f5f5f5;
+    padding:15px;
+    margin:12px 0;
+    border-radius:12px;
+    font-size:17px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.caja:hover{
+    background:#25D366;
+    color:white;
+    transform:translateY(-3px);
+}
+
+/* ===== RESEÑAS ===== */
+
+.resenas{
+    background:white;
+    margin:20px;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.resenas h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.resena{
+    background:#f7f7f7;
+    padding:18px;
+    border-left:5px solid #25D366;
+    border-radius:12px;
+    margin:15px 0;
+}
+
+.resena span{
+    font-size:22px;
+}
+
+/* ===== ¿QUÉ INCLUYE? ===== */
+
+.incluye{
+    background:white;
+    margin:20px;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.incluye h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.item{
+    background:#f5f5f5;
+    padding:15px;
+    margin:10px 0;
+    border-radius:12px;
+    font-weight:bold;
+}/* ===== PREGUNTAS FRECUENTES ===== */
+
+.faq{
+    background:#fff;
+    margin:20px;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.faq h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+details{
+    background:#f5f5f5;
+    padding:15px;
+    margin:10px 0;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+summary{
+    font-size:18px;
+    font-weight:bold;
+}
+
+details p{
+    margin-top:10px;
+    color:#555;
+}
+
+/* ===== GARANTÍA ===== */
+
+.garantia{
+    background:#111827;
+    color:white;
+    margin:20px;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.garantia h2{
+    margin-bottom:20px;
+}
+
+.garantia p{
+    margin:12px 0;
+    font-size:17px;
+}
+
+/* ===== TEXTO CONTRA ENTREGA ===== */
+
+.contra{
+    text-align:center;
+    font-weight:bold;
+    margin:20px;
+    color:#25D366;
+}
+
+/* ===== BOTÓN PRINCIPAL ===== */
+
+.boton{
+    display:block;
+    width:90%;
+    max-width:420px;
+    margin:25px auto;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    text-align:center;
+    padding:18px;
+    border-radius:50px;
+    font-size:20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.boton:hover{
+    background:#1ea952;
+}
+
+/* ===== BOTÓN FLOTANTE ===== */
+
+.whatsapp-fijo{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:65px;
+    height:65px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:34px;
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+    z-index:999;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width:600px){
+
+.hero h1{
+    font-size:30px;
+}
+
+.subtitulo{
+    font-size:16px;
+}
+
+#contador{
+    font-size:16px;
+}
+
+.comprar-ahora,
+.boton{
+    font-size:18px;
+}.barra-superior{
+    background:#ff2d55;
+    color:white;
+    text-align:center;
+    font-weight:bold;
+    padding:10px;
+    font-size:15px;
+    white-space:nowrap;
+    overflow:hidden;
+}
+
+.barra-superior{
+    animation:mover 12s linear infinite;
+}
+
+@keyframes mover{
+    0%{
+        transform:translateX(100%);
+    }
+    100%{
+        transform:translateX(-100%);
+    }
+}.viendo{
+    background:#fff3cd;
+    color:#856404;
+    padding:12px;
+    margin:15px auto;
+    width:90%;
+    max-width:450px;
+    text-align:center;
+    border-radius:12px;
+    font-weight:bold;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}/* ===== FOOTER ===== */
+
+.footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+    margin-top:40px;
+}
+
+.footer h2{
+    color:#25D366;
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+.footer p{
+    margin:8px 0;
+    font-size:16px;
+}.descuento{
+    display:inline-block;
+    margin-top:15px;
+    background:#ff0000;
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+    padding:12px 25px;
+    border-radius:50px;
+    animation:latido 1s infinite;
+}
+
+@keyframes latido{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.08);
+}
+
+100%{
+transform:scale(1);
+}
+
+}/* ===== ESTADÍSTICAS ===== */
+
+.estadisticas{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    margin:25px 20px;
+}
+
+.dato{
+    background:#ffffff;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.dato h2{
+    color:#25D366;
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+.dato p{
+    font-size:15px;
+    font-weight:bold;
+}/* ===== LOGO PREMIUM ===== */
+
+.logo-premium{
+    font-size:36px;
+    font-weight:900;
+    color:#ffffff;
+    letter-spacing:3px;
+    margin-bottom:15px;
+    text-shadow:2px 2px 8px rgba(0,0,0,.3);
+}
+
+.premium{
+    display:inline-block;
+    margin-top:15px;
+    background:#FFD700;
+    color:#111;
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:bold;
+    font-size:16px;
+}
